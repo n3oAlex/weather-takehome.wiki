@@ -1,2 +1,0 @@
-## GetAllEmployees
-## CanViewEmployees
