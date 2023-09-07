@@ -1,0 +1,10 @@
+## GetTemplateFolder
+## GetTemplateFolderList
+## CreateTemplateFolder
+## UpdateTemplateFolder
+## RenameTemplateFolder
+## DeleteTemplateFolder
+## ChangeLegalEntity
+## AddTemplateSubfolder
+## DeleteTemplateSubfolder
+## RenameTemplateSubfolder

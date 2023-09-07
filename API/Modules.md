@@ -1,0 +1,427 @@
+### Agreement Module
+#### Endpoints
+- `/agreement/{agreementId}/archive`
+	- #HRAdmin , #FullAdmin 
+	- POST
+	- [ArchiveAgreement](Backend/Modules/Agreement%20Module.md#ArchiveAgreement)
+- `/agreement/{agreementId}/unarchive`
+	- #HRAdmin , #FullAdmin 
+	- POST
+	- [UnarchiveAgreement](Backend/Modules/Agreement%20Module.md#UnarchiveAgreement)
+- `/agreement/{agreementId}`
+	- #HRAdmin , #FullAdmin 
+	- DELETE
+	- [DeleteAgreement](Backend/Modules/Agreement%20Module.md#DeleteAgreement)
+	- ![[Pasted image 20230907155617.png]]
+- `/agreement`
+	- #Anonymous, #User, #Observer, #Manager, #HRAdmin, #FullAdmin
+	- GET
+	- [ListAgreements](Backend/Modules/Agreement%20Module.md#ListAgreements)
+- `/agreement/{agreementId}`
+	- #Anonymous, #User, #Observer, #Manager, #HRAdmin, #FullAdmin
+	- GET
+	- [GetAgreement](Backend/Modules/Agreement%20Module.md#GetAgreement)
+- `/agreement/{agreementId}/documents/{name}`
+	- #Anonymous, #User, #Observer, #Manager, #HRAdmin, #FullAdmin
+	- GET
+	- [GetAgreementDocument](Backend/Modules/Agreement%20Module.md#GetAgreementDocument)
+- `/agreement`
+	- #User, #Manager, #HRAdmin , #FullAdmin 
+	- POST
+	- [UploadAgreement](Backend/Modules/Agreement%20Module.md#UploadAgreement)
+	- ![[Pasted image 20230907155631.png]]
+- `/agreement/{agreementId}`
+	- #Anonymous, #User, #Observer, #Manager, #HRAdmin, #FullAdmin
+	- POST
+	- [ImportAgreement](Backend/Modules/Agreement%20Module.md#ImportAgreement)
+- `/agreement/generate`
+	- #HRAdmin , #FullAdmin 
+	- POST
+	- [MassGenerate](Backend/Modules/Agreement%20Module.md#MassGenerate)
+- `/agreement/update`
+	- #HRAdmin , #FullAdmin 
+	- POST
+	- [UpdateAgreement](Backend/Modules/Agreement%20Module.md#UpdateAgreement)
+
+
+### CodeList Module
+#### Endpoints
+- `/code-lists`
+	- #HRAdmin, #FullAdmin
+	- GET
+	- [GetCodeLists](Backend/Modules/CodeList%20Module.md#GetCodeLists)
+- `/code-lists`
+	- #HRAdmin, #FullAdmin
+	- POST
+	- [ImportCodeLists](Backend/Modules/CodeList%20Module.md#ImportCodeLists)
+- `/code-list`
+	- #HRAdmin, #FullAdmin
+	- POST
+	- [CreateCodeList](Backend/Modules/CodeList%20Module.md#CreateCodeList)
+	- ![[Pasted image 20230907155514.png]]
+- `/code-list/{codeListId}`
+	- #HRAdmin, #FullAdmin
+	- POST
+	- [UpdateCodeList](Backend/Modules/CodeList%20Module.md#UpdateCodeList)
+	- ![[Pasted image 20230907155532.png]]
+- `/code-list/{codeListId}`
+	- #HRAdmin, #FullAdmin
+	- DELETE
+	- [DeleteCodeList](Backend/Modules/CodeList%20Module.md#DeleteCodeList)
+	- ![[Pasted image 20230907155545.png]]
+- `/event-reasons`
+	- #HRAdmin, #FullAdmin
+	- GET
+	- [GetEventReasons](Backend/Modules/CodeList%20Module.md#GetEventReasons)
+
+### Employees Module
+#### Endpoints
+- `/employees`
+	- #Anonymous, #User, #Observer, #Manager, #HRAdmin, #FullAdmin
+	- GET
+	- [GetAllEmployees](Backend/Modules/Employees%20Module.md#GetAllEmployees)
+- `/employees/canView`
+	- #Anonymous, #User, #Observer, #Manager, #HRAdmin, #FullAdmin
+	- GET
+	- [CanViewEmployees](Backend/Modules/Employees%20Module.md#CanViewEmployees)
+
+### Specifications Module
+#### Endpoints
+- `/process-specification`
+	- #HRAdmin, #FullAdmin
+	- POST
+	- [CreateProcessSpecification](Backend/Modules/Specifications%20Module.md#CreateProcessSpecification)
+	- ![[Pasted image 20230907155345.png]]
+- `/process-specifications`
+	- #Manager, #HRAdmin, #FullAdmin
+	- GET
+	- [GetProcessSpecifications](Backend/Modules/Specifications%20Module.md#GetProcessSpecifications)
+- `/process-specification/{processSpecificationId}`
+	- #HRAdmin, #FullAdmin
+	- GET
+	- [GetProcessSpecification](Backend/Modules/Specifications%20Module.md#GetProcessSpecification)
+- `/process-specification/{processSpecificationId}`
+	- #HRAdmin, #FullAdmin
+	- POST
+	- [UpdateProcessSpecification](Backend/Modules/Specifications%20Module.md#UpdateProcessSpecification)
+	- ![[Pasted image 20230907155406.png]]
+- `/process-specification/{processSpecificationId}`
+	- #HRAdmin, #FullAdmin
+	- DELETE
+	- [DeleteProcessSpecification](Backend/Modules/Specifications%20Module.md#DeleteProcessSpecification)
+	- ![[Pasted image 20230907155421.png]]
+- `/process-specification/{processSpecificationId}/template`
+	- #HRAdmin, #FullAdmin
+	- POST
+	- [AddTemplate](Backend/Modules/Specifications%20Module.md#AddTemplate)
+- `/process-specification/{processSpecificationId}/template/{templateId}`
+	- #HRAdmin, #FullAdmin
+	- DELETE
+	- [RemoveTemplate](Backend/Modules/Specifications%20Module.md#RemoveTemplate)
+- `/process-specification/{processSpecificationId}/trigger`
+	- #HRAdmin, #FullAdmin
+	- POST
+	- [AddTrigger](Backend/Modules/Specifications%20Module.md#AddTrigger)
+- `/process-specification/{processSpecificationId}/trigger/{triggerId}`
+	- #HRAdmin, #FullAdmin
+	- POST
+	- [UpdateTrigger](Backend/Modules/Specifications%20Module.md#UpdateTrigger)
+- `/process-specification/{processSpecificationId}/trigger/{triggerId}`
+	- #HRAdmin, #FullAdmin
+	- DELETE
+	- [DeleteTrigger](Backend/Modules/Specifications%20Module.md#DeleteTrigger)
+- `/process-specifications/export`
+	- #FullAdmin
+	- GET
+	- [ExportProcessSpecifications](Backend/Modules/Specifications%20Module.md#ExportProcessSpecifications)
+- `/process-specifications/import`
+	- #FullAdmin
+	- POST
+	- [ImportProcessSpecifications](Backend/Modules/Specifications%20Module.md#ImportProcessSpecifications)
+- `/process-specifications/selfService`
+	- #Anonymous, #User, #Observer, #Manager, #HRAdmin, #FullAdmin
+	- GET
+	- [GetSelfServiceSpecifications](Backend/Modules/Specifications%20Module.md#GetSelfServiceSpecifications)
+- `/process-specifications/selfService`
+	- #FullAdmin
+	- POST
+	- [SetSelfServiceSpecifications](Backend/Modules/Specifications%20Module.md#SetSelfServiceSpecifications)
+- `/process-specifications/legal-entities`
+	- #Anonymous, #User, #Observer, #Manager, #HRAdmin, #FullAdmin
+	- GET
+	- [GetLegalEntities](Backend/Modules/Specifications%20Module.md#GetLegalEntities)
+
+
+### Tokens Module
+#### Endpoints
+- `/tokens`
+	- #HRAdmin, #FullAdmin
+	- GET
+	- [GetTokenList](Backend/Modules/Tokens%20Module.md#GetTokenList)
+- `/tokens/export`
+	- #FullAdmin
+	- GET
+	- [ExportTokens](Backend/Modules/Tokens%20Module.md#ExportTokens)
+- `/tokens`
+	- #FullAdmin
+	- POST
+	- [ImportTokens](Backend/Modules/Tokens%20Module.md#ImportTokens)
+- `/token`
+	- #FullAdmin
+	- POST
+	- [CreateToken](Backend/Modules/Tokens%20Module.md#CreateToken)
+	- ![[Pasted image 20230907155255.png]]
+- `/token/{tokenId}`
+	- #FullAdmin
+	- POST
+	- [UpdateToken](Backend/Modules/Tokens%20Module.md#UpdateToken)
+	- ![[Pasted image 20230907155026.png]]
+- `/token/{tokenId}`
+	- #FullAdmin
+	- DELETE
+	- [DeleteToken](Backend/Modules/Tokens%20Module.md#DeleteToken)
+	- ![[Pasted image 20230907155238.png]]
+
+### TemplateFolder Module
+#### Endpoints
+- `/templatefolder/{folderId}`
+	- #FullAdmin
+	- GET
+	- [GetTemplateFolder](Backend/Modules/TemplateFolder%20Module.md#GetTemplateFolder)
+- `/templatefolders`
+	- #HRAdmin , #FullAdmin
+	- GET
+	- [GetTemplateFolderList](Backend/Modules/TemplateFolder%20Module.md#GetTemplateFolderList)
+- `/templatefolder`
+	- #FullAdmin
+	- POST
+	- [CreateTemplateFolder](Backend/Modules/TemplateFolder%20Module.md#CreateTemplateFolder)
+	- ![[Pasted image 20230907160708.png]]
+- `/templatefolder/{folderId}`
+	- #FullAdmin
+	- POST
+	- [UpdateTemplateFolder](Backend/Modules/TemplateFolder%20Module.md#UpdateTemplateFolder)
+- `/templatefolder/{folderId}/rename`
+	- #FullAdmin
+	- POST
+	- [RenameTemplateFolder](Backend/Modules/TemplateFolder%20Module.md#RenameTemplateFolder)
+	- ![[Pasted image 20230907160756.png]]
+- `/templatefolder/{folderId}`
+	- #FullAdmin
+	- DELETE
+	- [DeleteTemplateFolder](Backend/Modules/TemplateFolder%20Module.md#DeleteTemplateFolder)
+	- ![[Pasted image 20230907160812.png]]
+- `/templatefolder/{folderId}/legal-entity`
+	- #FullAdmin
+	- POST
+	- [ChangeLegalEntity](Backend/Modules/TemplateFolder%20Module.md#ChangeLegalEntity)
+	- ![[Pasted image 20230907160740.png]]
+- `/templatefolder/{folderId}/subfolders`
+	- #HRAdmin , #FullAdmin
+	- POST
+	- [AddTemplateSubfolder](Backend/Modules/TemplateFolder%20Module.md#AddTemplateSubfolder)
+	- ![[Pasted image 20230907160832.png]]
+- `/templatefolder/{folderId}/subfolder/{subfolderId}`
+	- #HRAdmin , #FullAdmin
+	- DELETE
+	- [DeleteTemplateSubfolder](Backend/Modules/TemplateFolder%20Module.md#DeleteTemplateSubfolder)
+	- ![[Pasted image 20230907160903.png]]
+- `/templatefolder/{folderId}/subfolder/{subfolderId}/rename`
+	- #HRAdmin , #FullAdmin
+	- POST
+	- [RenameTemplateSubfolder](Backend/Modules/TemplateFolder%20Module.md#RenameTemplateSubfolder)
+	- ![[Pasted image 20230907160847.png]]
+
+### Template Module
+#### Endpoints
+- `/template/document`
+	- #HRAdmin, #FullAdmin
+	- POST
+	- [UploadTemplateDocument](Backend/Modules/Template%20Module.md#UploadTemplateDocument)
+- `/template`
+	- #HRAdmin, #FullAdmin
+	- POST
+	- [CreateTemplate](Backend/Modules/Template%20Module.md#CreateTemplate)
+	- ![[Pasted image 20230907162230.png]]
+- `/template/{templateId}`
+	- #HRAdmin, #FullAdmin
+	- POST
+	- [UpdateTemplate](Backend/Modules/Template%20Module.md#UpdateTemplate)
+	- ![[Pasted image 20230907162244.png]]
+- `/template/{templateId}`
+	- #HRAdmin, #FullAdmin
+	- DELETE
+	- [DeleteTemplate](Backend/Modules/Template%20Module.md#DeleteTemplate)
+	- ![[Pasted image 20230907162300.png]]
+- `/template/{templateId}`
+	- #Anonymous, #User, #Observer, #Manager, #HRAdmin, #FullAdmin
+	- GET
+	- [GetTemplate](Backend/Modules/Template%20Module.md#GetTemplate)
+- `/template/{templateId}/download`
+	- #Anonymous, #User, #Observer, #Manager, #HRAdmin, #FullAdmin
+	- GET
+	- [GetTemplateFile](Backend/Modules/Template%20Module.md#GetTemplateFile)
+- `/template/export`
+	- #FullAdmin
+	- POST
+	- [ExportTemplates](Backend/Modules/Template%20Module.md#ExportTemplates)
+- `/template/import`
+	- #FullAdmin
+	- POST
+	- [ImportTemplates](Backend/Modules/Template%20Module.md#ImportTemplates)
+### SigningProcess Module
+#### Endpoints
+- `/signingProcess`
+	- #Manager, #HRAdmin, #FullAdmin
+	- POST
+	- [CreateProcess](Backend/Modules/SigningProcess%20Module.md#CreateProcess)
+	- ![[Pasted image 20230907163546.png]]
+- `/signingProcess/{processId}`
+	- #Observer, #Manager, #HRAdmin, #FullAdmin
+	- POST
+	- [ImportProcess](Backend/Modules/SigningProcess%20Module.md#ImportProcess)
+- `/signingProcess/createWithIgnoreFilters`
+	- #FullAdmin
+	- POST
+	- [CreateProcessForce](Backend/Modules/SigningProcess%20Module.md#CreateProcessForce)
+- `/signingProcess/event`
+	- #FullAdmin
+	- POST
+	- [CreateFromEvent](Backend/Modules/SigningProcess%20Module.md#CreateFromEvent)
+- `/signingProcess/send`
+	- #Manager, #HRAdmin, #FullAdmin
+	- POST
+	- [SendForSigning](Backend/Modules/SigningProcess%20Module.md#SendForSigning)
+	- ![[Pasted image 20230907163705.png]]
+- `/signingProcess/{processId}`
+	- #Manager, #HRAdmin, #FullAdmin
+	- DELETE
+	- [DeleteProcess](Backend/Modules/SigningProcess%20Module.md#DeleteProcess)
+	- ![[Pasted image 20230907163609.png]]
+- `/signingProcess`
+	- #Observer, #Manager, #HRAdmin, #FullAdmin
+	- GET
+	- [GetAllProcesses](Backend/Modules/SigningProcess%20Module.md#GetAllProcesses)
+- `/signingProcess/pendingSignature`
+	- #User, #Observer, #Manager, #HRAdmin, #FullAdmin
+	- GET
+	- [GetMyProcessesWithPendingSignature](Backend/Modules/SigningProcess%20Module.md#GetMyProcessesWithPendingSignature)
+- `/signingProcess/{processId}`
+	- #User, #Observer, #Manager, #HRAdmin, #FullAdmin
+	- GET
+	- [GetProcess](Backend/Modules/SigningProcess%20Module.md#GetProcess)
+- `/signingProcess/{processId}/{caseId}/document`
+	- #User, #Observer, #Manager, #HRAdmin, #FullAdmin
+	- GET
+	- [GetDocument](Backend/Modules/SigningProcess%20Module.md#GetDocument)
+- `/signingProcess/assently`
+	- #Anonymous, #User, #Observer, #Manager, #HRAdmin, #FullAdmin
+	- POST
+	- [UpdateAssentlyStatus](Backend/Modules/SigningProcess%20Module.md#UpdateAssentlyStatus)
+- `/signingProcess/{processId}/archive`
+	- #Manager, #HRAdmin, #FullAdmin
+	- POST
+	- [ArchiveProcess](Backend/Modules/SigningProcess%20Module.md#ArchiveProcess)
+	- ![[Pasted image 20230907163635.png]]
+- `/signingProcess/{processId}/unarchive`
+	- #Manager, #HRAdmin, #FullAdmin
+	- POST
+	- [UnarchiveProcess](Backend/Modules/SigningProcess%20Module.md#UnarchiveProcess)
+	- ![[Pasted image 20230907163638.png]]
+- `/signingProcess/{processId}/complete`
+	- #FullAdmin
+	- POST
+	- [CompleteProcess](Backend/Modules/SigningProcess%20Module.md#CompleteProcess)
+- `/signingProcess/selfService`
+	- #User, #Observer, #Manager, #HRAdmin, #FullAdmin
+	- POST
+	- [CreateSelfServiceProcess](Backend/Modules/SigningProcess%20Module.md#CreateSelfServiceProcess)
+	- ![[Pasted image 20230907164239.png]]
+- `/signingProcess/{processId}/checkAssently`
+	- #Manager, #HRAdmin, #FullAdmin
+	- POST
+	- [CheckForAssentlyUpdates](Backend/Modules/SigningProcess%20Module.md#CheckForAssentlyUpdates)
+- `/signingProcess/{processId}/audit`
+	- #HRAdmin, #FullAdmin
+	- GET
+	- [GetProcessAudit](Backend/Modules/SigningProcess%20Module.md#GetProcessAudit)
+- `/signingProcess/exportAudits`
+	- #HRAdmin, #FullAdmin
+	- POST
+	- [ExportAudits](Backend/Modules/SigningProcess%20Module.md#ExportAudits)
+- `/signingProcess/stats`
+	- #FullAdmin
+	- GET
+	- [GetStats](Backend/Modules/SigningProcess%20Module.md#GetStats)
+- `/signingProcess/generate`
+	- #HRAdmin, #FullAdmin
+	- POST
+	- [MassGenerate](Backend/Modules/SigningProcess%20Module.md#MassGenerate)
+- `/signingProcess/{processId}/overrides`
+	- #HRAdmin, #FullAdmin
+	- GET
+	- [GetOverrides](Backend/Modules/SigningProcess%20Module.md#GetOverrides)
+- `/signingProcess/{processId}/overrides`
+	- #HRAdmin, #FullAdmin
+	- POST
+	- [SetOverrides](Backend/Modules/SigningProcess%20Module.md#SetOverrides)
+- `/signingProcess/{processId}/retrigger`
+	- #HRAdmin, #FullAdmin
+	- POST
+	- [ReTrigger](Backend/Modules/SigningProcess%20Module.md#ReTrigger)
+- `/signingProcess/sendforesign`
+	- #Observer, #Manager, #HRAdmin, #FullAdmin
+	- POST
+	- [SendForSignature](Backend/Modules/SigningProcess%20Module.md#SendForSignature)
+	- ![[Pasted image 20230907163850.png]]
+- `/signingProcess/sendManyForSignature`
+	- #Observer, #Manager, #HRAdmin, #FullAdmin
+	- POST
+	- [SendManyForSignature](Backend/Modules/SigningProcess%20Module.md#SendManyForSignature)
+- `/signingProcess/{processId}/{caseId}/remindSigningCase`
+	- #Observer, #Manager, #HRAdmin, #FullAdmin
+	- POST
+	- [RemindSigningCase](Backend/Modules/SigningProcess%20Module.md#RemindSigningCase)
+- `/signingProcess/{processId}/currentValues`
+	- #Manager, #HRAdmin, #FullAdmin
+	- GET
+	- [CurrentValues](Backend/Modules/SigningProcess%20Module.md#CurrentValues)
+### RetentionPolicy Module¨
+#### Endpoints
+- `/retentionPolicy`
+	- #HRAdmin , #FullAdmin 
+	- GET
+	- [GetAll](Backend/Modules/RetentionPolicy%20Module.md#GetAll)
+- `/retentionPolicy`
+	- #FullAdmin
+	- POST
+	- [Create](Backend/Modules/RetentionPolicy%20Module.md#Create)
+- `/retentionPolicy/{id}`
+	- #FullAdmin
+	- POST
+	- [Update](Backend/Modules/RetentionPolicy%20Module.md#Update)
+- `/retentionPolicy/{id}`
+	- #FullAdmin
+	- DELETE
+	- [Delete](Backend/Modules/RetentionPolicy%20Module.md#Delete)
+- `/retentionPolicy/PastRetentionCount`
+	- #Anonymous, #User, #Observer, #Manager, #HRAdmin, #FullAdmin
+	- POST
+	- [PastRetentionCount](Backend/Modules/RetentionPolicy%20Module.md#PastRetentionCount)
+### LegalEntity Module
+#### Enpoints
+- `/legal-entities`
+	- #Anonymous, #User, #Observer, #Manager, #HRAdmin, #FullAdmin
+	- GET
+	- [GetLegalEntities](Backend/Modules/LegalEntities%20Module.md#GetLegalEntities)
+
+### User Module
+#### Endpoints
+- `/report-problem`
+	- #Anonymous, #User, #Observer, #Manager, #HRAdmin, #FullAdmin
+	- POST
+	- [ReportProblem](Backend/Modules/User%20Module.md#ReportProblem)
+- `/user/{username}`
+	- #HRAdmin, #FullAdmin
+	- GET
+	- [GetUser](Backend/Modules/User%20Module.md#GetUser)

@@ -1,0 +1,10 @@
+## ArchiveAgreement
+## UnarchiveAgreement
+## DeleteAgreement
+## ListAgreements
+## GetAgreement
+## GetAgreementDocument
+## UploadAgreement
+## ImportAgreement
+## MassGenerate
+## UpdateAgreement

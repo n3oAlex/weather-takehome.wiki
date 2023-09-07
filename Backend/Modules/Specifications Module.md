@@ -1,0 +1,15 @@
+## CreateProcessSpecification
+## GetProcessSpecifications
+## GetProcessSpecification
+## UpdateProcessSpecification
+## DeleteProcessSpecification
+## AddTemplate
+## RemoveTemplate
+## AddTrigger
+## UpdateTrigger
+## DeleteTrigger
+## ExportProcessSpecifications
+## ImportProcessSpecifications
+## GetSelfServiceSpecifications
+## SetSelfServiceSpecifications
+## GetLegalEntities
